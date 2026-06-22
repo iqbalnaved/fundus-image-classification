@@ -1,0 +1,31 @@
+EXP6 8/15/2025
+
+python fives800.py --model gpt-4.1-mini --run 1 --shot 0
+python fives800.py --model gpt-4.1-mini --run 2 --shot 0
+python fives800.py --model gpt-4.1-mini --run 3 --shot 0
+
+python fives800.py --model gpt-4.1-mini --run 1 --shot 25
+python fives800.py --model gpt-4.1-mini --run 2 --shot 25
+python fives800.py --model gpt-4.1-mini --run 3 --shot 25
+
+python fives800.py --model gpt-4.1-mini --run 1 --shot 50
+python fives800.py --model gpt-4.1-mini --run 2 --shot 50
+python fives800.py --model gpt-4.1-mini --run 3 --shot 50
+
+python fives800.py --model gpt-4.1-mini --run 1 --shot 100
+python fives800.py --model gpt-4.1-mini --run 2 --shot 100
+python fives800.py --model gpt-4.1-mini --run 3 --shot 100
+
+python fives800.py --model gpt-4.1-mini --run 1 --shot 150
+python fives800.py --model gpt-4.1-mini --run 2 --shot 150
+python fives800.py --model gpt-4.1-mini --run 3 --shot 150
+
+
+---
+
+
+
+
+
+
+
